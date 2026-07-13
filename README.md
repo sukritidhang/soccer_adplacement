@@ -1,7 +1,7 @@
 # soccer_adplacement
-This code is only for academic and research purposes.
 
-> **S.  Dhang, F. Zheng, P.HJ. Chong, J Lok M. Zhang, and S. Dev,**, *"Occlusion-Aware Advertisement Placement in Soccer Penalty Area"*,Multimedia Tools and Applications 85, 611. 
+
+> **S.  Dhang, F. Zheng, P.HJ. Chong, J Lok M. Zhang, and S. Dev,**, *"Occlusion-Aware Advertisement Placement in Soccer Penalty Area"*,Multimedia Tools and Applications 85, 611, 2026. 
 
  Please cite the above paper if you intend to use whole/part of the code. This code is only  for academic and research purposes.
 
