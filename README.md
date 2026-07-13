@@ -1,6 +1,10 @@
 # soccer_adplacement
 This code is only for academic and research purposes.
 
+> **S.  Dhang, F. Zheng, P.HJ. Chong, J Lok M. Zhang, and S. Dev,**, *"Occlusion-Aware Advertisement Placement in Soccer Penalty Area"*,Multimedia Tools and Applications 85, 611. 
+
+ Please cite the above paper if you intend to use whole/part of the code. This code is only  for academic and research purposes.
+
 
 ## Code Organization
 
@@ -38,4 +42,20 @@ coordinates.
 4. python3 occl_error_comp.py: Run this script to compute the occlusion error.
 5. In the following folder structure inside ./metric.
     - python3 consistency_flicker_index_plt.py: Run this script to evalute the consistency over consecutive frames. Analyze temporal consistency using optical flow consistency and flicker index metrics. These metrics help determine whether player movements and overall video dynamics remain unaffected by the inserted advertisement.
-    - python3 ssim_psnr.py: Run this script to evaluate the visual fidelity of our advert insertion framework, between the original and modified video frames
+    - python3 ssim_psnr.py: Run this script to evaluate the visual fidelity of our advert insertion framework, between the original and modified video frames.
+  
+
+ ## Citation
+
+If you use this work, please cite:
+
+```bibtex
+@article{dhang2026occlusion,
+  title={Occlusion-Aware Advertisement Placement in Soccer Penalty Area},
+  author={Dhang, Sukriti and Zheng, Fucheng and Chong, HJ Peter and Zhang, Mimi and Dev, Soumyabrata},
+  journal={Multimedia Tools and Applications},
+  volume={85},
+  pages={611},
+  year={2026},
+  publisher={Springer}
+}
